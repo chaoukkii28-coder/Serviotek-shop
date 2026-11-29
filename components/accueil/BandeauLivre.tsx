@@ -59,7 +59,25 @@ export default function BandeauLivre() {
             rel="noopener noreferrer"
             className="font-bold text-white underline hover:opacity-90"
           >
-            Le Mémo de la Reconstruction · <span className="font-mono">10,90 €</span>
+            Le Mémo de la Reconstruction
+          </a>{" "}
+          · Kindle{" "}
+          <a
+            href="https://www.amazon.fr/dp/B0HC4R1HQ3"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold text-white underline hover:opacity-90"
+          >
+            <span className="font-mono">2,99 €</span>
+          </a>{" "}
+          ou broché{" "}
+          <a
+            href="https://www.amazon.fr/dp/B0HSVYCW2M"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-bold text-white underline hover:opacity-90"
+          >
+            <span className="font-mono">10,90 €</span>
           </a>{" "}
           — l'essentiel pour les 72 premières heures.
         </p>

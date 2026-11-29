@@ -37,8 +37,8 @@ export default function LivreEnAvant() {
 
       <div className="flex items-center justify-between gap-2 bg-white" style={{ padding: "6px 9px" }}>
         <div className="min-w-0">
-          <p className="truncate text-[12px] font-bold text-encre">Le Guide de la Reconstruction</p>
-          <p className="font-mono text-[13px] font-bold text-encre">dès 9,99 €</p>
+          <p className="truncate text-[12px] font-bold text-encre">Guide &amp; Mémo de la Reconstruction</p>
+          <p className="font-mono text-[13px] font-bold text-encre">dès 2,99 €</p>
         </div>
         <span
           className="shrink-0 rounded-full font-bold text-white"
