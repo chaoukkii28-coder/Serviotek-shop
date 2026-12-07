@@ -67,9 +67,9 @@ et le sitemap désignait alors un autre domaine que le site.
 
 ## État du site
 
-- **9 produits** : le stock propre (achats fournisseurs) + les Xiaomi Redmi Buds
-  8 Active, remis en ligne le 7 déc. 2026 à la demande du propriétaire (un client
-  les demande ; image d'illustration Unsplash, pas encore de vraie photo). En nov. 2026,
+- **8 produits**, uniquement du stock propre (achats fournisseurs). Les Xiaomi
+  Redmi Buds 8 Active ont été remis en ligne puis retirés le 7 déc. 2026 (vendus
+  au client qui les demandait). En nov. 2026,
   retrait du collier chat AirTag, des Xiaomi Redmi Buds 8 Active et des 6
   références en dropshipping CJ (prise Wi-Fi, caméra solaire, visseuse USB,
   masseur EMS, calculatrice-tablette, projecteur galaxie) — récupérables via
