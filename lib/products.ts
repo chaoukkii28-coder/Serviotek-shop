@@ -266,6 +266,37 @@ export const products: Product[] = [
     },
   },
   {
+    slug: "xiaomi-redmi-buds-8-active",
+    name: "Xiaomi Redmi Buds 8 Active",
+    price: 30.00,
+    tagline: "Jusqu'à 37h d'autonomie",
+    description:
+      "Écouteurs sans fil Semi-Intra avec transducteur titane 14,2mm, basses puissantes et réduction de bruit IA lors des appels.",
+    specs: [
+      { label: "Couleur", value: "Noir" },
+      { label: "Autonomie", value: "37h avec boîtier de charge" },
+      { label: "Connexion", value: "Bluetooth 5.4" },
+      { label: "Étanchéité", value: "IP54" },
+    ],
+    categorie: "audio",
+    images: ["https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=800"],
+    promo: { pct: 20, until: "2026-08-31T23:59:59+02:00" },
+    conformite: {
+      fabricant: {
+        nom: "Xiaomi Technology Netherlands B.V.",
+        adresse: "Prinses Beatrixlaan 582, 2595BM Den Haag, Pays-Bas",
+      },
+      avertissements: [
+        "Tenir hors de portée des jeunes enfants (petites pièces, risque d'ingestion ou d'étouffement).",
+        "Ne pas utiliser à volume élevé de façon prolongée : risque pour l'audition.",
+        "Étanchéité IP54 : résiste aux projections et à la transpiration, mais ne pas immerger dans l'eau.",
+        "Ne pas utiliser les écouteurs pendant leur charge.",
+        "Interrompre l'utilisation en cas d'inconfort ou d'irritation auriculaire.",
+        "Ne pas exposer le boîtier de charge à une chaleur excessive ou à l'humidité.",
+      ],
+    },
+  },
+  {
     slug: "ecouteurs-anc-reduction-bruit",
     name: "Casque à réduction de bruit active ANC",
     price: 17.98,
