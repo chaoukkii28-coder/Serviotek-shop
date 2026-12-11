@@ -100,7 +100,7 @@ export default function LivresPage() {
             EN VIDÉO · 30 SECONDES
           </p>
           <video
-            className="aspect-video w-full rounded-[3px] bg-black"
+            className="mx-auto aspect-video w-full max-w-[820px] rounded-[3px] bg-black"
             src="/videos/guide-reconstruction.mp4"
             poster="/videos/guide-reconstruction-affiche.jpg"
             controls
