@@ -93,6 +93,16 @@ export default function BandeauLivre() {
           </a>
         </p>
       </div>
+      <video
+        className="aspect-video min-w-[260px] max-w-[560px] flex-1 basis-[360px] rounded-[3px] bg-black"
+        src="/videos/guide-reconstruction.mp4"
+        poster="/videos/guide-reconstruction-affiche.jpg"
+        controls
+        playsInline
+        preload="none"
+      >
+        Votre navigateur ne peut pas lire cette vidéo.
+      </video>
     </section>
   );
 }
