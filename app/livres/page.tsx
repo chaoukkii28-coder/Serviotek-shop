@@ -95,6 +95,22 @@ export default function LivresPage() {
           </p>
         </div>
 
+        <section className="flex flex-col gap-3 rounded bg-encre p-[clamp(12px,2.5vw,24px)] text-creme">
+          <p className="font-mono text-[11.5px] tracking-[0.1em] text-clairMuted">
+            EN VIDÉO · 30 SECONDES
+          </p>
+          <video
+            className="aspect-video w-full rounded-[3px] bg-black"
+            src="/videos/guide-reconstruction.mp4"
+            poster="/videos/guide-reconstruction-affiche.jpg"
+            controls
+            playsInline
+            preload="none"
+          >
+            Votre navigateur ne peut pas lire cette vidéo.
+          </video>
+        </section>
+
         {LIVRES.map((l) => (
           <section
             key={l.titre}
