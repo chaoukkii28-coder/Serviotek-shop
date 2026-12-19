@@ -50,6 +50,30 @@ const LIVRES: Livre[] = [
   },
 ];
 
+type Edition = { langue: string; titre: string; image: string; liens: Format[] };
+
+const EDITIONS: Edition[] = [
+  {
+    langue: "English",
+    titre: "The Guide to Rebuilding",
+    image: "/images/livre/guide-en.jpg",
+    liens: [
+      { label: "Amazon.com", prix: "19,99 $", url: "https://www.amazon.com/s?k=The+Guide+to+Rebuilding+Chaouki&i=stripbooks" },
+      { label: "Amazon.co.uk", prix: "15,99 £", url: "https://www.amazon.co.uk/s?k=The+Guide+to+Rebuilding+Chaouki&i=stripbooks" },
+    ],
+  },
+  {
+    langue: "العربية",
+    titre: "دليل إعادة البناء",
+    image: "/images/livre/guide-ar.jpg",
+    liens: [
+      { label: "Kindle", prix: "4,99 $", url: "https://www.amazon.com/s?k=%D8%AF%D9%84%D9%8A%D9%84+%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1+Chaouki&i=digital-text" },
+    ],
+  },
+];
+
+const BIENTOT = ["Español", "Deutsch", "Italiano", "Português", "हिन्दी", "中文"];
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": LIVRES.map((l) => ({
@@ -161,6 +185,52 @@ export default function LivresPage() {
             </div>
           </section>
         ))}
+
+        <section className="flex flex-col gap-3 rounded bg-white p-[clamp(16px,3vw,28px)]">
+          <p className="font-mono text-[11.5px] tracking-[0.1em] text-violet">
+            DANS LE MONDE ENTIER
+          </p>
+          <h2
+            className="font-bold leading-[1.05] tracking-[-0.03em]"
+            style={{ fontSize: "clamp(22px, 3vw, 30px)" }}
+          >
+            Le Guide dans d&apos;autres langues
+          </h2>
+          <div className="grid gap-3 [grid-template-columns:repeat(auto-fill,minmax(320px,1fr))]">
+            {EDITIONS.map((e) => (
+              <div key={e.langue} className="flex gap-3 rounded border border-bordureSep p-3">
+                <a
+                  href={e.liens[0].url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="relative block aspect-[2/3] w-[80px] shrink-0 overflow-hidden rounded-[3px]"
+                >
+                  <Image src={e.image} alt={`Couverture : ${e.titre}`} fill sizes="80px" className="object-cover" />
+                </a>
+                <div className="flex flex-col gap-2">
+                  <p className="font-mono text-[11px] tracking-[0.08em] text-grisTexte">{e.langue}</p>
+                  <p className="font-bold leading-tight text-encre">{e.titre}</p>
+                  <div className="flex flex-wrap gap-2">
+                    {e.liens.map((f) => (
+                      <a
+                        key={f.label}
+                        href={f.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="whitespace-nowrap rounded bg-vert px-3 py-1.5 text-[13px] font-bold text-white hover:opacity-90"
+                      >
+                        {f.label} · <span className="font-mono">{f.prix}</span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+          <p className="text-[14px] text-grisTexte">
+            Bientôt : {BIENTOT.join(" · ")}
+          </p>
+        </section>
 
         <p className="px-1 font-mono text-[11px] text-grisTexte">
           Vendus et expédiés par Amazon ·{" "}
