@@ -58,7 +58,8 @@ const EDITIONS: Edition[] = [
     titre: "The Guide to Rebuilding",
     image: "/images/livre/guide-en.jpg",
     liens: [
-      { label: "Amazon.com", prix: "19,99 $", url: "https://www.amazon.com/s?k=The+Guide+to+Rebuilding+Chaouki&i=stripbooks" },
+      { label: "Broché", prix: "19,99 $", url: "https://www.amazon.com/dp/B0HWTJPL6P" },
+      { label: "Kindle", prix: "6,99 $", url: "https://www.amazon.com/dp/B0HWTYJ6F6" },
       { label: "Amazon.co.uk", prix: "15,99 £", url: "https://www.amazon.co.uk/s?k=The+Guide+to+Rebuilding+Chaouki&i=stripbooks" },
     ],
   },
@@ -67,12 +68,20 @@ const EDITIONS: Edition[] = [
     titre: "دليل إعادة البناء",
     image: "/images/livre/guide-ar.jpg",
     liens: [
-      { label: "Kindle", prix: "4,99 $", url: "https://www.amazon.com/s?k=%D8%AF%D9%84%D9%8A%D9%84+%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1+Chaouki&i=digital-text" },
+      { label: "Kindle", prix: "4,99 $", url: "https://www.amazon.com/dp/B0HWWBJ32X" },
+    ],
+  },
+  {
+    langue: "中文",
+    titre: "重建指南",
+    image: "/images/livre/guide-zh.jpg",
+    liens: [
+      { label: "Kindle", prix: "4,99 $", url: "https://www.amazon.com/s?k=%E9%87%8D%E5%BB%BA%E6%8C%87%E5%8D%97+Chaouki&i=digital-text" },
     ],
   },
 ];
 
-const BIENTOT = ["Español", "Deutsch", "Italiano", "Português", "हिन्दी", "中文"];
+const BIENTOT = ["Español", "Deutsch", "Italiano", "Português", "हिन्दी"];
 
 const jsonLd = {
   "@context": "https://schema.org",
