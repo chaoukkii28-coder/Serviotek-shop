@@ -147,10 +147,10 @@ export default function LivresPage() {
 
         <section className="flex flex-col gap-3 rounded bg-encre p-[clamp(12px,2.5vw,24px)] text-creme">
           <p className="font-mono text-[11.5px] tracking-[0.1em] text-clairMuted">
-            EN VIDÉO · 30 SECONDES
+            EN VIDÉO · 40 SECONDES
           </p>
           <video
-            className="mx-auto aspect-video w-full max-w-[820px] rounded-[3px] bg-black"
+            className="mx-auto aspect-[9/16] w-full max-w-[360px] rounded-[3px] bg-black"
             src="/videos/guide-reconstruction.mp4"
             poster="/videos/guide-reconstruction-affiche.jpg"
             controls

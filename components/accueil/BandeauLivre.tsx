@@ -94,7 +94,7 @@ export default function BandeauLivre() {
         </p>
       </div>
       <video
-        className="aspect-video min-w-[260px] max-w-[560px] flex-1 basis-[360px] rounded-[3px] bg-black"
+        className="aspect-[9/16] w-full min-w-[200px] max-w-[300px] flex-1 basis-[220px] rounded-[3px] bg-black"
         src="/videos/guide-reconstruction.mp4"
         poster="/videos/guide-reconstruction-affiche.jpg"
         controls
