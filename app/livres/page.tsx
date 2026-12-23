@@ -79,9 +79,26 @@ const EDITIONS: Edition[] = [
       { label: "Kindle", prix: "4,99 $", url: "https://www.amazon.com/s?k=%E9%87%8D%E5%BB%BA%E6%8C%87%E5%8D%97+Chaouki&i=digital-text" },
     ],
   },
+  {
+    langue: "Español",
+    titre: "La Guía de la Reconstrucción",
+    image: "/images/livre/guide-es.jpg",
+    liens: [
+      { label: "Broché", prix: "19,99 $", url: "https://www.amazon.com/dp/B0HX1CVGRL" },
+      { label: "Kindle", prix: "6,99 $", url: "https://www.amazon.com/dp/B0HX1C3CB8" },
+    ],
+  },
+  {
+    langue: "Deutsch",
+    titre: "Der Leitfaden für den Wiederaufbau",
+    image: "/images/livre/guide-de.jpg",
+    liens: [
+      { label: "Broché", prix: "19,99 $", url: "https://www.amazon.com/dp/B0HX1BC8GY" },
+    ],
+  },
 ];
 
-const BIENTOT = ["Español", "Deutsch", "Italiano", "Português", "हिन्दी"];
+const BIENTOT = ["Italiano", "Português", "हिन्दी"];
 
 const jsonLd = {
   "@context": "https://schema.org",
