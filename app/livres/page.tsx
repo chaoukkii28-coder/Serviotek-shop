@@ -94,11 +94,20 @@ const EDITIONS: Edition[] = [
     image: "/images/livre/guide-de.jpg",
     liens: [
       { label: "Broché", prix: "19,99 $", url: "https://www.amazon.com/dp/B0HX1BC8GY" },
+      { label: "Kindle", prix: "6,99 $", url: "https://www.amazon.com/dp/B0HTKCQ9DK" },
+    ],
+  },
+  {
+    langue: "Italiano",
+    titre: "La Guida alla Ricostruzione",
+    image: "/images/livre/guide-it.jpg",
+    liens: [
+      { label: "Kindle", prix: "6,99 $", url: "https://www.amazon.com/dp/B0HTK7JVKG" },
     ],
   },
 ];
 
-const BIENTOT = ["Italiano", "Português", "हिन्दी"];
+const BIENTOT = ["Português", "हिन्दी"];
 
 const jsonLd = {
   "@context": "https://schema.org",
